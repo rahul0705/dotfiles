@@ -1,5 +1,9 @@
 # Dotfiles
 
+I use [Etch](https://www.rm-industries.com/etch/docs/getting-started/) to manage
+my terminal, editor, and packages across macOS, Linux, and Windows.
+[Explore my setup](https://www.rahulmohandas.com/dotfiles/) before running the bootstrap.
+
 ## Bootstrap a new machine
 
 The bootstrap requires Git. Python 3.9+ is also required unless using
